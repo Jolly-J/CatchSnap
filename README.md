@@ -10,12 +10,12 @@
   <sub>Local Douyin & Xiaohongshu (RED) Media Downloader built with Flutter & Kotlin</sub>
 </p>
 
-[![Release](https://img.shields.io/badge/Release-v1.0.0-FF385C?style=flat-square)](https://github.com/Jolly-J/CatchSnap/releases/tag/v1.0.0)
-[![Platform](https://img.shields.io/badge/Platform-Android%2010%2B-blue?style=flat-square&logo=android)](https://developer.android.com/)
-[![Framework](https://img.shields.io/badge/Framework-Flutter%203.x-02569B?style=flat-square&logo=flutter)](https://flutter.dev/)
-[![Language](https://img.shields.io/badge/Language-Dart%20%7C%20Kotlin-orange?style=flat-square)](https://kotlinlang.org/)
-[![License](https://img.shields.io/badge/License-MIT-success?style=flat-square)](LICENSE)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local-2ea44f?style=flat-square)](#-纯本地免服解析-privacy-first)
+[![Release](https://img.shields.io/badge/Release-v1.0.0-FF385C.svg)](https://github.com/Jolly-J/CatchSnap/releases/tag/v1.0.0)
+[![Platform](https://img.shields.io/badge/Platform-Android%2010%2B-blue.svg?logo=android)](https://developer.android.com/)
+[![Framework](https://img.shields.io/badge/Framework-Flutter%203.x-02569B.svg?logo=flutter)](https://flutter.dev/)
+[![Language](https://img.shields.io/badge/Language-Dart%20%7C%20Kotlin-orange.svg)](https://kotlinlang.org/)
+[![License](https://img.shields.io/badge/License-MIT-success.svg)](LICENSE)
+[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local-2ea44f.svg)](#-纯本地免服解析-privacy-first)
 
 *不管是抖音超清原画、小红书高码率视频与无损图集，还是动态实况素材，一键捕获，直存相册。*
 
